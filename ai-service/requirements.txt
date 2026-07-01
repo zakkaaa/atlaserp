@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+numpy
+python-multipart
+pypdf
+pytesseract
+pdf2image
+opencv-python
